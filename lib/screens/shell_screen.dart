@@ -1,13 +1,11 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
-import '../state/auth_state.dart';
-import '../widgets/app_header.dart';
-import '../theme.dart';
+import '../services/app_state.dart';
+import '../widgets/widgets.dart';
+import '../_core/theme.dart';
 import 'favoritos_screen.dart';
 import 'home_screen.dart';
 
-/// Estrutura logada: header fixo (logo + Sair) e navegação inferior
-/// com "Catálogo" e "Meus favoritos" (menu do site web).
 class ShellScreen extends StatefulWidget {
   const ShellScreen({super.key});
   @override

@@ -4,14 +4,9 @@ import 'package:provider/provider.dart';
 
 import 'screens/login_screen.dart';
 import 'screens/shell_screen.dart';
-import 'services/api_client.dart';
-import 'services/auth_service.dart';
-import 'services/filmes_service.dart';
-import 'services/token_store.dart';
-import 'state/auth_state.dart';
-import 'state/favoritos_state.dart';
-import 'state/filmes_state.dart';
-import 'theme.dart';
+import 'services/services.dart';
+import 'services/app_state.dart';
+import '_core/theme.dart';
 
 void main() {
   WidgetsFlutterBinding.ensureInitialized();

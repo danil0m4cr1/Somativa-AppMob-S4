@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
-import '../services/auth_service.dart';
-import '../state/auth_state.dart';
-import '../theme.dart';
-import '../widgets/auth_widgets.dart';
+import '../services/services.dart';
+import '../services/app_state.dart';
+import '../_core/theme.dart';
+import '../widgets/widgets.dart';
 
 class CadastroScreen extends StatefulWidget {
   const CadastroScreen({super.key});

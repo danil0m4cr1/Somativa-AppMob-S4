@@ -1,11 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import '../models/filme.dart';
-import '../state/favoritos_state.dart';
-import '../state/filmes_state.dart';
-import '../theme.dart';
-import '../widgets/filme_grid.dart';
-import '../widgets/states.dart';
+import '../services/app_state.dart';
+import '../_core/theme.dart';
+import '../widgets/widgets.dart';
 import 'detalhes_screen.dart';
 
 class FavoritosScreen extends StatefulWidget {

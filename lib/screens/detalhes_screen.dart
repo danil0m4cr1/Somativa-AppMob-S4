@@ -1,12 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import '../models/filme.dart';
-import '../state/favoritos_state.dart';
-import '../state/filmes_state.dart';
-import '../theme.dart';
-import '../widgets/app_header.dart';
-import '../widgets/movie_card.dart';
-import '../widgets/states.dart';
+import '../services/app_state.dart';
+import '../_core/theme.dart';
+import '../widgets/widgets.dart';
 
 class DetalhesScreen extends StatefulWidget {
   const DetalhesScreen({super.key, required this.filmeId});
